@@ -1,0 +1,1 @@
+python training/train.py -c configs/sam2.1_test.yaml --output-path /scratch/ydaketi/SWI/medsam_da/MedSAM2-main/exp_log/samda_test --use-cluster 0 --num-gpus 1 --num-nodes 1
